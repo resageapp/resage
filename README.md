@@ -1,13 +1,19 @@
 # Resage
 
-越读越懂你的 AI 阅读工具 · **[resage.app](https://resage.app)**
+**An AI reading companion that gets to know how you learn.** Chat alongside any book you open, and Resage builds a picture of your understanding across everything you read — the more you use it, the better it fits you.
 
-这里是 Resage 的公开反馈站 —— 代码不在这，但你的声音在。中文、English 都行。
+🌱 **[resage.app](https://resage.app)**
 
-## 反馈入口
+This is Resage's public home. The code lives elsewhere, but your voice lives here. English or 中文 — both welcome.
 
-- 🐛 **Bug、崩溃、异常** → 开一个 [Issue](../../issues)
-- 💡 **功能建议、使用讨论、提问** → 来 [Discussions](../../discussions)
-- 📮 **每次更新的内容** → 看 [Releases](../../releases)
+### Feedback & updates
 
-提 Bug 时如果能附上：用的哪本书、什么操作、期望什么/实际什么，我们会修得更快。
+- 🐛 **Bugs, crashes** → open an [Issue](../../issues)
+- 💡 **Feature ideas, questions, discussion** → [Discussions](../../discussions)
+- 📮 **What's new in each release** → [Releases](../../releases)
+
+When filing a bug, telling us the book, what you did, and expected vs. actual helps us fix it faster.
+
+---
+
+**越读越懂你的 AI 阅读工具。** 以书为锚，陪你边读边聊；跨书把你的学习攒成体系 —— 用得越久，越合你。这里是 Resage 的公开反馈站，代码不在这，但你的声音在。中文、English 都行。
